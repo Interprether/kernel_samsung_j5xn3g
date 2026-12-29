@@ -268,7 +268,7 @@ void *def_tapan_mbhc_cal(void)
 #else
 //Enabling the MIC Bias Voltage of Earmic
 static struct snd_soc_jack hs_jack;
-static struct mutex jack_mutex;
+static DEFINE_MUTEX(jack_mutex);
 #endif /* CONFIG_SAMSUNG_JACK */
 
 static struct afe_clk_cfg mi2s_rx_clk_v1 = {

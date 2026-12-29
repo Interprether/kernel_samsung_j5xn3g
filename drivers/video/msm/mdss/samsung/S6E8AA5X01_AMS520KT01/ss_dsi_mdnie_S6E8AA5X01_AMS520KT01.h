@@ -1346,7 +1346,6 @@ static char DSI0_UI_NATURAL_MDNIE_2[] ={
 static char DSI0_UI_MOVIE_MDNIE_1[] ={
 	0xEB,
 	0x01, //mdnie_en
-	0x00, //data_width mask 00 000
 	0x30, //scr_roi 1 scr algo_roi 1 algo 00 1 0 00 1 0
 	0x00, //data_width mask 00 000
 };
